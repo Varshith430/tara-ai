@@ -1,0 +1,5 @@
+# your key and your calls stay on your computer
+.env
+calls/
+node_modules/
+.DS_Store

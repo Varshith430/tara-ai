@@ -1,0 +1,60 @@
+THE PROMPTS FOR TARA'S 16 PICTURES
+Made in the Gemini app on Dec 26 and 27, 2026.
+
+Tip: always go back to the first picture. If you edit an edited picture again and again, the face changes.
+Tip: use a made-up person. Never use a photo of a real person.
+
+
+PICTURE 1: the photo (rest)
+Create an image: a photorealistic 16:9 picture that looks like one frame of a video call. A friendly Indian woman, about 28 years old. She is a completely invented person and must not look like any real person or celebrity. Warm brown skin with natural skin texture, dark brown eyes, black hair tied back in a low braid so both ears are visible, a small maroon bindi, small gold jhumka earrings, a mustard yellow cotton kurta with a simple round neck. She faces the camera directly, head perfectly straight, shoulders level, exactly in the centre, head and shoulders visible, some space above her head. Mouth closed and relaxed with a very slight smile. Eyes open, looking straight into the camera. Soft daylight from the front, evenly lit face without hard shadows. Behind her a cosy Hyderabad home, softly out of focus, with a green plant, a wooden shelf and a warm lamp. Very sharp focus on the face. No text, no logo, no frame, no phone, no app interface.
+
+
+EVERY OTHER PICTURE STARTS WITH THESE WORDS
+Go back to the very first picture, where her mouth is closed. Keep everything exactly the same, pixel for pixel: the same woman, same head position and head size, same hair, same earrings, same clothes, same light, same background and same framing.
+
+... and then only one of these sentences is added:
+
+PICTURE 2: aa (aa.jpg)
+Change only her mouth and jaw: she is saying a long aa sound, mouth open wide, jaw lowered naturally, upper teeth slightly visible, tongue low, dark inside of the mouth.
+
+PICTURE 3: oo (oo.jpg)
+Change only her mouth: she is saying oo, as in moon. Lips rounded and pushed forward, a small round opening, jaw only slightly lowered, no smile.
+
+PICTURE 4: ee (ee.jpg)
+Change only her mouth: she is saying ee, as in see. Lips stretched a little to the sides, small opening, upper and lower teeth visible and almost together, jaw almost closed. Speaking, not laughing.
+
+PICTURE 5: mm (mm.jpg)
+Change only her mouth: she is saying mm, as in mother. Lips gently pressed together, no teeth, no smile, relaxed cheeks.
+
+PICTURE 6: uh (uh.jpg)
+Change only her mouth: she is saying uh, as in cup. Mouth relaxed and half open, jaw lowered a little, only the edge of the upper teeth just visible, no smile.
+
+PICTURE 7: ff (ff.jpg)
+Change only her mouth: she is saying ff, as in five. Upper front teeth resting on the lower lip, lips almost closed, no smile.
+
+PICTURE 8: eyes closed (blink.jpg)
+Change only her eyes: both eyes are gently closed, as in the middle of a normal blink. Eyebrows stay where they are.
+
+PICTURE 9: oh (oh.jpg)
+Change only her mouth: she is saying oh, as in go. Lips rounded, medium size round opening, jaw lowered a little, no teeth visible, no smile.
+
+PICTURE 10: a small smile (smile.jpg)
+Change only her expression: a warm, natural, happy smile with the upper teeth visible, eyes smiling a little, mouth not wide open.
+
+PICTURE 11: happy (happy.jpg)
+Change only her facial expression: she just heard great news from a friend and is truly happy. A big, warm, real smile with the upper teeth visible, cheeks lifted, lower eyelids pushed up so the eyes are a little narrower, small smile lines at the outer corners of the eyes. Her eyes still look straight into the camera.
+
+PICTURE 12: worried (sad.jpg)
+Change only her facial expression: a friend just told her something sad and she feels sorry for them. The inner ends of her eyebrows are raised and pulled a little together, soft fine lines in the middle of the forehead, caring soft eyes with the upper eyelids a little lower, lips closed with the corners slightly down. Her eyes still look straight into the camera.
+
+PICTURE 13: surprised (wow.jpg)
+Change only her facial expression: a friend just told her something surprising and good. Both eyebrows raised high, fine lines across the forehead, eyes open wider, lips slightly parted. Her eyes still look straight into the camera.
+
+PICTURE 14: laughing (laugh.jpg)
+Change only her facial expression: she laughs out loud at a friend's joke. Mouth open in a wide laugh with the upper teeth visible, cheeks high, lower eyelids pushed up, eyes almost closed from laughing but still a little open, laugh lines next to the eyes.
+
+PICTURE 15: teasing (tease.jpg)
+Change only her facial expression: she teases a friend in a kind way. One eyebrow raised, a small one-sided smile with closed lips, eyes a little narrowed and playful. Her eyes still look straight into the camera.
+
+PICTURE 16: thinking (think.jpg)
+Change only her facial expression: she is thinking about a question. Her eyes look up and a little to the side, eyebrows slightly raised and a little uneven, lips softly pressed together and pulled a little to one side.

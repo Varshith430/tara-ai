@@ -1,0 +1,53 @@
+TARA - your own AI you can video call
+From the YouTube channel Varshith Maloth, @varshithh-dev
+
+
+WHAT YOU NEED
+- a laptop or computer with a microphone
+- Google Chrome
+- Node.js 22 or newer, free from https://nodejs.org
+- a free Gemini key from https://aistudio.google.com/apikey
+
+
+START HER, STEP BY STEP
+1. Install Node.js. Just click Next until it is done.
+2. Unzip this folder.
+3. Mac: open the app Terminal, type the word   node   then a space,
+   pull the file server.js from the folder "app" into the window, press Enter.
+   Windows: double-click start-windows.bat
+4. Open Chrome and go to   http://localhost:8474
+5. Paste your free Gemini key into the box and press Save.
+6. Press "Call Tara", allow the microphone, and say hello.
+   Headphones make it better, because then she does not hear herself.
+
+To stop her: press Control + C in the window from step 3, or close it.
+
+
+GOOD TO KNOW
+- Tara is an AI. Her face is a made-up person. Always tell people that.
+- Your key is like a password. Never show it in a video or a screenshot,
+  and never send it to anyone. It is saved only on your computer,
+  in the file "app/.env". Delete that file to remove the key.
+- The free plan gives about 20 calls a day. Google can use free calls
+  to improve its products, so never tell her secrets.
+  You must be 18 or older for a Gemini key.
+- Tara runs only on your computer. Nobody on the internet or in your
+  Wi-Fi can open her page, and other websites can not use her.
+- Your calls are not saved. If you want to save one, open
+  http://localhost:8474/?keep=1 and look into the folder app/calls.
+- Sometimes the free voice is slow for the first answer. Just wait a moment.
+
+
+WHAT IS INSIDE
+app        the page and all the code
+pictures   all 16 pictures of Tara
+prompts    the exact words I used in Gemini for every picture
+
+
+CHANGE HER
+- Her character: open app/server.js and change the text that tells her who she is.
+- Her voice: in the same file, change the name of the voice.
+
+
+I tested this on a Mac with Chrome. If something does not work on Windows,
+write it in the comments and I will look at it.

@@ -1,0 +1,1 @@
+{"name": "tara", "version": "1.0.0", "description": "A free talking AI with a face, on your own computer", "type": "module", "scripts": {"start": "node server.js"}, "private": true}
